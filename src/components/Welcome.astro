@@ -1,189 +1,197 @@
 ---
-import astro from "../assets/astro.svg";
 import carlota from "../assets/carlota.jpg";
 import matrix from "../assets/matrix.mp4";
+import gen from "../assets/icon-gen.png";
+import info from "../assets/icon-info.png";
+import master from "../assets/icon-master.png";
+import titulo from "../assets/icon-titulo.png";
 import "../styles/global.css";
 ---
 
-<video autoplay muted loop class="video-background" height="400" width="400">
+<video autoplay muted loop class="video-background">
   <source src={matrix} type="video/mp4" />
   Your browser does not support the video tag.
 </video>
 <section class="cajita">
   <div>
-    <img src={astro.src} alt="Imagen 1" class="card-icon" />
+    <img src={master.src} alt="Masteres" class="card-icon" />
     <h1>Másteres</h1>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <p>Pulsa para ver el contenido</p>
   </div>
 
   <div>
-    <img src={astro.src} alt="Imagen 1" class="card-icon" />
+    <img src={titulo.src} alt="Títulos" class="card-icon" />
     <h1>Títulos</h1>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <p>Pulsa para ver el contenido</p>
   </div>
   <div>
-    <img src={astro.src} alt="Imagen 1" class="card-icon" />
+    <img src={info.src} alt="Información" class="card-icon" />
     <h1>Información al Estudiante</h1>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <p>Pulsa para ver el contenido</p>
   </div>
   <div>
-    <img src={astro.src} alt="Imagen 1" class="card-icon" />
-    <h1>Aula Intergeneracional</h1>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <img src={gen.src} alt="Aula Intergeneracional" class="card-icon" />
+    <h1>Generación de Contenido</h1>
+    <p>Pulsa para ver el contenido</p>
   </div>
 </section>
 <img src={carlota.src} alt="Imagen 2" class="img-hor" />
 
+<button id="modo-accesible">Modo Accesible</button>
+
+<span>© 2024 UCO Mobile First. Todos los derechos reservados.</span>
+
 <style>
-  @media screen and (max-width: 480px) {
-    html {
-      background-image: linear-gradient(
-        180deg,
-        rgba(246, 246, 246, 1) 0%,
-        rgba(188, 186, 209, 1) 56%,
-        rgba(116, 170, 80, 1) 100%
-      );
-
-      h1 {
-        font-size: 1rem;
-      }
-
-      p {
-        font-size: 0.9rem;
-      }
-    }
-
-    video {
-      margin: 1rem 0;
-      padding: 0;
-      height: fit-content;
-    }
-
-    .img-hor {
-      width: 100%;
-      height: 70%;
-    }
-
-    .card-icon {
-      background-color: #c9bea9;
-      border-radius: 50%;
-      padding: 10px;
-      width: 60px;
-      height: 60px;
-    }
-
-    .cajita {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1rem;
-      margin: 1rem 0;
-      width: 90%;
-    }
-
-    div {
-      padding: 0.5rem;
-      border-radius: 10px;
-      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-      text-align: center;
-    }
-  }
-
-  @media screen and (min-width: 768px) {
-    .card-icon {
-      background-color: #c9bea9;
-      border-radius: 50%;
-      padding: 10px;
-      width: 80px;
-      height: 80px;
-    }
-
-    html {
-      background-image: linear-gradient(
-        180deg,
-        rgba(246, 246, 246, 1) 0%,
-        rgba(188, 186, 209, 1) 56%,
-        rgba(116, 170, 80, 1) 100%
-      );
-      h2 {
-        font-size: 1.5rem;
-      }
-      p {
-        font-size: 1.2rem;
-      }
-    }
-
-    .cajita {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      width: 80%;
-      margin: 1rem 0;
-      gap: 2rem;
-    }
-  }
   html {
-    background-image: linear-gradient(
-      180deg,
-      rgba(246, 246, 246, 1) 0%,
-      rgba(188, 186, 209, 1) 56%,
-      rgba(116, 170, 80, 1) 100%
-    );
-
-    h1 {
-      font-size: 1rem;
-    }
-
-    p {
-      font-size: 0.9rem;
-    }
+    background-color: var(--background-color);
   }
 
   video {
-    margin: 1rem 0;
     padding: 0;
-    height: fit-content;
+    height: 400px;
+    width: 90%;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  span {
+    margin: 1rem 0;
+    font-size: 0.8rem;
+    color: var(--text-color);
+  }
+
+  button {
+    background-color: var(--blue);
+    color: var(--text-color);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 1rem 0;
   }
 
   .img-hor {
     width: 100%;
-    height: 70%;
+    height: 30%;
   }
 
   .card-icon {
-    background-color: #c9bea9;
+    background-color: var(--secondary-color);
     border-radius: 50%;
     padding: 10px;
-    width: 60px;
-    height: 60px;
+    width: 80px;
+    height: 80px;
   }
 
   .cajita {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 1rem;
-    margin: 1rem 0;
-    width: 90%;
+    margin: 1.5rem 0;
   }
 
   div {
-    padding: 0.5rem;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease;
+    padding: 1.5rem;
+    border-radius: 5px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
     text-align: center;
   }
 
   div:nth-child(1) {
-    background-color: #f94144;
+    background-color: var(--red);
   }
 
   div:nth-child(2) {
-    background-color: #90be6d;
+    background-color: var(--green);
   }
 
   div:nth-child(3) {
-    background-color: rgb(223, 210, 66);
+    background-color: var(--yellow);
   }
 
   div:nth-child(4) {
-    background-color: #5b97cc;
+    background-color: var(--blue);
+  }
+
+  /* Media Queries para Responsividad */
+
+  /* Tablet */
+  @media screen and (min-width: 766px) {
+    video {
+      height: 400px;
+    }
+
+    .card-icon {
+      background-color: var(--secondary-color);
+      border-radius: 50%;
+      padding: 10px;
+      width: 120px;
+      height: 120px;
+    }
+
+    p {
+      font-size: 1.2rem;
+    }
+
+    .cajita {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+
+    button {
+      font-size: 1.2rem;
+      padding: 15px 30px;
+    }
+
+    span {
+      font-size: 1rem;
+    }
+  }
+
+  /* Desktop */
+  @media screen and (min-width: 1024px) {
+    video {
+      height: 500px;
+    }
+
+    .card-icon {
+      background-color: var(--secondary-color);
+      border-radius: 50%;
+      padding: 10px;
+      width: 150px;
+      height: 150px;
+    }
+
+    .cajita {
+      width: 90%;
+    }
+
+    div {
+      width: 90%;
+      margin: auto;
+    }
+
+    .img-hor {
+      width: 100vw;
+      height: 40%;
+    }
   }
 </style>
+
+<script>
+  // Función para activar el modo accesible
+  const htmlElement = document.documentElement;
+  const button = document.getElementById("modo-accesible");
+  button!.addEventListener("click", () => {
+    if (htmlElement.classList.contains("dark")) {
+      htmlElement.classList.remove("dark");
+      alert("Modo Accesible desactivado");
+      return;
+    }
+    htmlElement.classList.toggle("dark");
+    alert("Modo Accesible activado");
+  });
+</script>

@@ -1,8 +1,24 @@
 :root {
+  --red: #f94144;
+  --blue: #5b97cc;
+  --green: #90be6d;
+  --yellow: #f9c74f;
   --primary-color: #007bff;
   --secondary-color: #6c757d;
   --background-color: #f8f9fa;
   --text-color: #212529;
+}
+
+/* Dark mode styles */
+:root.dark {
+  --primary-color: #0d6efd;
+  --red: #ff5f5f;
+  --blue: #0077ff;
+  --green: #00ff00;
+  --yellow: #ffff00;
+  --secondary-color: #6c757d;
+  --background-color: #212529;
+  --text-color: #f8f9fa;
 }
 
 body {
